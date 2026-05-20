@@ -1,0 +1,77 @@
+{
+  "Urdecon": {
+    "headers": {
+      "Accept-Ranges": "[bytes]",
+      "Server": "[HTTPd]",
+      "Connection": "[keep-alive]",
+      "Age": "[0]",
+      "Date": "[Fri, 14 Nov 2025 18:27:20 GMT]",
+      "Content-Type": "[text/html; charset=UTF-8]"
+    },
+    "robots_txt": "https://urdecon.es/robots.txt",
+    "plugins": {
+      "wp-smushit": {
+        "vulnerabilities": {
+          "Smush – Lazy Load Images, Optimize & Compress Images \u003C= 3.9.8 - Cross-Site Scripting": {
+            "score": 4.4,
+            "cve": "CVE-2022-1009",
+            "references": [
+              "https://www.wordfence.com/threat-intel/vulnerabilities/id/64b22728-cb07-48be-94b7-1089156490cd?source=api-prod"
+            ],
+            "rating": "Medium",
+            "published": "2022-05-03 00:00:00",
+            "title": "Smush – Lazy Load Images, Optimize & Compress Images \u003C= 3.9.8 - Cross-Site Scripting"
+          }
+        },
+        "version": "3.8.3",
+        "url": "https://urdecon.es/wp-content/plugins/wp-smushit"
+      }
+    },
+    "php_version": "8.2.29",
+    "user_enumeration": {
+      "1": {
+        "name": "administratore",
+        "slug": "administratore"
+      },
+      "2": {
+        "name": "Construcciones Urdecón",
+        "slug": "urdecon"
+      }
+    },
+    "started": "Fri, Nov 14 2025 18:27:18",
+    "wp_config": "https://urdecon.es/wp-config.php",
+    "wp_version": {
+      "version": "5.7.14",
+      "status": "outdated"
+    },
+    "finished": "Fri, Nov 14 2025 18:30:35",
+    "readme": "https://urdecon.es/readme.html",
+    "requests": 3,
+    "user_registration": "wp-login.php?action=register",
+    "url": "https://urdecon.es/",
+    "duration": "3:16",
+    "core": {
+      "WordPress Core \u003C 5.9.1 - jQuery Prototype Pollution": {
+        "score": 8.8,
+        "cve": "CVE-2021-20083",
+        "references": [
+          "https://www.wordfence.com/threat-intel/vulnerabilities/id/c90844e1-0502-4d08-888f-4835f63f8dd0?source=api-prod"
+        ],
+        "rating": "High",
+        "published": "2022-03-11 00:00:00",
+        "title": "WordPress Core \u003C 5.9.1 - jQuery Prototype Pollution"
+      }
+    },
+    "themes": {
+      "twentynineteen": {
+        "active": false,
+        "vulnerabilities": "No known vulnerabilities",
+        "version": "1.5",
+        "url": "https://urdecon.es/wp-content/themes/twentynineteen"
+      }
+    },
+    "requests_per_second": 1,
+    "wp_cron": "https://urdecon.es/wp-cron.php",
+    "sitemap": "https://urdecon.es/sitemap.xml"
+  }
+}

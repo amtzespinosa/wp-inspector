@@ -1,0 +1,4 @@
+.env
+/frontend/.next
+/frontend/node_modules
+/db/.env

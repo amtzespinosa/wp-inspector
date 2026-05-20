@@ -1,0 +1,17 @@
+wp-includes/rss-functions.php
+wp-includes/wp-db.php
+wp-includes/class-pop3.php
+wp-includes/class-phpass.php
+wp-includes/class-simplepie.php
+wp-includes/Requests/Transport/cURL.php
+wp-includes/Requests/Transport/fsockopen.php
+wp-load.php
+wp-settings.php
+wp-content/plugins/hello.php
+wp-content/plugins/akismet/class.akismet.php
+wp-content/themes/twentytwenty/functions.php
+wp-content/themes/twentytwenty/index.php
+phpinfo.php
+info.php
+test.php
+debug.php

@@ -1,0 +1,51 @@
+# Git folders
+.git/
+.git/HEAD
+.git/config
+.git/index
+.git/refs/heads/
+.git/refs/tags/
+.git/objects/
+
+# Git related files
+.gitignore
+.gitattributes
+.gitmodules
+.gitkeep
+
+# Git archive leaks
+.git.zip
+.git.tar.gz
+.git.tar
+.git.bak
+.git_backup.zip
+git.zip
+git.tar.gz
+
+# CI/CD leaks
+.gitlab-ci.yml
+.github/
+.github/workflows/
+.github/ISSUE_TEMPLATE/
+
+# Composer
+composer.json
+composer.lock
+
+# Node
+package.json
+package-lock.json
+yarn.lock
+
+# Python
+requirements.txt
+Pipfile
+Pipfile.lock
+
+# Docker / Deploy
+.dockerignore
+docker-compose.yml
+Dockerfile
+.env.example
+.env.dev
+.env.local

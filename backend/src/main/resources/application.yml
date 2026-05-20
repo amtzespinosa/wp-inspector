@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/wp-inspector}
+    username: ${SPRING_DATASOURCE_USERNAME:wp-inspector}
+    password: ${SPRING_DATASOURCE_PASSWORD:wp-inspector}
+  jpa:
+    hibernate:
+      ddl-auto: ${SPRING_JPA_HIBERNATE_DDL_AUTO:validate}
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    show-sql: true
+
+  flyway:
+    enabled: ${SPRING_FLYWAY_ENABLED:true}
+    locations: ${SPRING_FLYWAY_LOCATIONS:classpath:db/migration}
+
+server:
+  port: ${SERVER_PORT:8080}
+
+wpinspector:
+  wordfence:
+    api-url: ${WORDFENCE_API_URL:https://www.wordfence.com/api/intelligence/v3/vulnerabilities/production}
+    api-key: ${WORDFENCE_API_KEY:}
+    cache-ttl-seconds: ${WORDFENCE_CACHE_TTL_SECONDS:86400}
+    cache-path: ${WORDFENCE_CACHE_PATH:}
